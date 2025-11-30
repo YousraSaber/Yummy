@@ -197,7 +197,7 @@ async function searchMeals() {
         for (let meal of meals) {
             cartona += `
         <div class="col-md-3">
-            <div class="meal rounded-2 cursor-pointer position-relative overflow-hidden">
+            <div class="meal rounded-2 cursor-pointer position-relative overflow-hidden" onclick="mealDetails(${meal.idMeal})">
                 <img class="w-100" src="${meal.strMealThumb}" alt="${meal.strMeal}">
                 <div class="meal-layer d-flex align-items-center text-black p-2 position-absolute start-0 top-0 w-100 h-100">
                     <h3>${meal.strMeal}</h3>
