@@ -59,7 +59,7 @@ function showMeals(recipesList) {
 
     for (let i = 0; i < meals.length; i++) {
         cartona += `
-        <div class="col-md-3">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
             <div class="meal rounded-2 cursor-pointer position-relative overflow-hidden " onclick="mealDetails(${meals[i].idMeal})">
                 <img class="w-100" src="${meals[i].strMealThumb}" alt="">
                 <div class="meal-layer d-flex align-items-center text-black p-2 position-absolute start-0 top-0 w-100 h-100">
@@ -99,7 +99,7 @@ async function mealDetails(id) {
 
 
     recipes.innerHTML = `
-        <div class="col-md-4">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
                     <img class="w-100 rounded-3" src="${meal.strMealThumb}" alt="">
                     <h2>${meal.strMeal}</h2>
                 </div>
@@ -196,7 +196,7 @@ async function searchMeals() {
         let cartona = "";
         for (let meal of meals) {
             cartona += `
-        <div class="col-md-3">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
             <div class="meal rounded-2 cursor-pointer position-relative overflow-hidden" onclick="mealDetails(${meal.idMeal})">
                 <img class="w-100" src="${meal.strMealThumb}" alt="${meal.strMeal}">
                 <div class="meal-layer d-flex align-items-center text-black p-2 position-absolute start-0 top-0 w-100 h-100">
@@ -230,7 +230,7 @@ async function categoriesMeals() {
     let cartona = ""
     for (let i = 0; i < categories.length; i++) {
         cartona += `
-        <div class="col-md-3">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
                     <div class="categ rounded-2 cursor-pointer" onclick="showSpecificCategory('${categories[i].strCategory}')">
                         <img class="w-100" src="${categories[i].strCategoryThumb}" alt="" srcset="">
                         <div class="categ-layer d-flex flex-column align-items-center justify-content-center text-center text-black p-2">
@@ -275,7 +275,7 @@ async function areaMeals() {
     let cartona = ""
     for (let i = 0; i < area.length; i++) {
         cartona += `
-        <div class="col-md-3">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
                     <div class="text-center cursor-pointer" onclick="showSpecificArea('${area[i].strArea}')">
                         <i class="fa-solid fa-house-laptop fa-4x"></i>
                         <h3 class="mt-2">${area[i].strArea}</h3>
@@ -316,7 +316,7 @@ async function ingredientsMeals() {
     let cartona = ""
     for (let i = 0; i < 20; i++) {
         cartona += `
-                <div class="col-md-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
                     <div class="text-center cursor-pointer" onclick="showSpecificIngr('${ingredient[i].strIngredient}')">
                         <i class="fa-solid fa-drumstick-bite fa-4x"></i>
                         <h3 class="mt-2">${ingredient[i].strIngredient}</h3>
